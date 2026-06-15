@@ -19,6 +19,7 @@
 .hero h1 {
   font-size: 3rem;
   font-weight: 700;
+  line-height: 1.1;
 }
 
 /* =========================
@@ -119,13 +120,20 @@
 @media (max-width: 768px) {
 
   .hero {
+    min-height: auto;
     text-align: center;
-    padding-top: 40px;
+    padding-top: 90px;
     padding-bottom: 40px;
   }
 
   .hero h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-bottom: 15px;
+  }
+
+  .hero p {
+    font-size: 1rem;
   }
 
   .hero .btn {
@@ -134,11 +142,11 @@
   }
 
   .navbar-brand .fw-bold {
-    font-size: 1.4rem;
+    font-size: 1.2rem;
   }
 
   .navbar-brand small {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
   }
 
 }
@@ -159,4 +167,36 @@
 
 .client-card:hover img{
   filter: grayscale(0%);
+}
+
+.card{
+  border-radius:16px;
+}
+
+.card-body{
+  padding:2rem;
+}
+
+.feature-card{
+  border:none;
+  border-radius:20px;
+  transition:.3s;
+  overflow:hidden;
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+}
+
+.feature-icon{
+  width:80px;
+  height:80px;
+  margin:auto;
+  border-radius:50%;
+  background:#ff7a00;
+  color:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
 }

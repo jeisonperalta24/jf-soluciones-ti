@@ -14,7 +14,7 @@ function Navbar() {
           <img
             src={logo}
             alt="JF Soluciones TI"
-            height="45"
+            height="42"
           />
 
           <div>

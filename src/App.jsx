@@ -9,6 +9,7 @@ import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
 import HowItWorks from "./components/HowItWorks";
 import Diagnostic from "./components/Diagnostic";
+import SeoContent from "./components/SeoContent";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <Diagnostic />
       <About />
       <Services />
+      <SeoContent />
       <WhyUs />
       <HowItWorks />
       <Clients />
