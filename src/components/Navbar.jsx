@@ -1,4 +1,4 @@
-import logo from "../assets/images/logo-jf-soluciones-ti.png";
+import logo from "../assets/images/logo-icono.png";
 
 function Navbar() {
   return (
@@ -6,12 +6,29 @@ function Navbar() {
 
       <div className="container">
 
-        <a className="navbar-brand" href="#">
+        <a
+          className="navbar-brand d-flex align-items-center"
+          href="#"
+        >
+
           <img
             src={logo}
             alt="JF Soluciones TI"
-            height="70"
+            height="45"
           />
+
+          <div>
+
+            <div className="fw-bold fs-3">
+              JF Soluciones TI
+            </div>
+
+            <small className="text-secondary">
+              Tu tranquilidad tecnológica
+            </small>
+
+          </div>
+
         </a>
 
         <button
