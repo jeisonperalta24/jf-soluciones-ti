@@ -1,0 +1,62 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+      rgba(0,0,0,.6),
+      rgba(0,0,0,.6)
+    ),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475")
+    center/cover;
+
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  background: #25d366;
+
+  color: white;
+
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  z-index: 999;
+}
+
+.service-card{
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.service-card:hover{
+  transform: translateY(-8px);
+}
+
+.service-card svg{
+  color: #FF8C00;
+}
+
+.client-card{
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.client-card:hover{
+  transform: translateY(-8px);
+}
