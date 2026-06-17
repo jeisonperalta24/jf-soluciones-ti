@@ -1,54 +1,69 @@
 function HowItWorks() {
+
+  const pasos = [
+    {
+      numero: "01",
+      titulo: "Contáctanos",
+      texto: "Escríbenos por WhatsApp, teléfono o formulario web."
+    },
+    {
+      numero: "02",
+      titulo: "Diagnóstico",
+      texto: "Analizamos el problema y definimos la mejor solución."
+    },
+    {
+      numero: "03",
+      titulo: "Cotización",
+      texto: "Te informamos costos, tiempos y alcance del servicio."
+    },
+    {
+      numero: "04",
+      titulo: "Solución",
+      texto: "Ejecutamos el servicio y verificamos su correcto funcionamiento."
+    }
+  ];
+
   return (
-    <section className="py-5 bg-light">
+    <section className="py-5">
 
       <div className="container">
 
-        <h2 className="text-center mb-5">
+        <h2 className="text-center fw-bold mb-3">
           ¿Cómo Trabajamos?
         </h2>
 
-        <div className="row text-center">
+        <p className="text-center text-muted mb-5">
+          Un proceso simple, transparente y orientado a resultados.
+        </p>
 
-          <div className="col-md-3">
-            <div className="card shadow border-0 p-4 h-100">
-              <h1>1️⃣</h1>
-              <h5>Contáctanos</h5>
-              <p>
-                Escríbenos por WhatsApp o formulario.
-              </p>
-            </div>
-          </div>
+        <div className="row">
 
-          <div className="col-md-3">
-            <div className="card shadow border-0 p-4 h-100">
-              <h1>2️⃣</h1>
-              <h5>Diagnóstico</h5>
-              <p>
-                Analizamos el problema.
-              </p>
-            </div>
-          </div>
+          {pasos.map((paso, index) => (
 
-          <div className="col-md-3">
-            <div className="card shadow border-0 p-4 h-100">
-              <h1>3️⃣</h1>
-              <h5>Cotización</h5>
-              <p>
-                Informamos costos y tiempos.
-              </p>
-            </div>
-          </div>
+            <div
+              key={index}
+              className="col-lg-3 col-md-6 mb-4"
+            >
 
-          <div className="col-md-3">
-            <div className="card shadow border-0 p-4 h-100">
-              <h1>4️⃣</h1>
-              <h5>Solución</h5>
-              <p>
-                Ejecutamos el servicio y damos soporte.
-              </p>
+              <div className="process-card h-100">
+
+                <div className="process-number">
+                  {paso.numero}
+                </div>
+
+                <h5 className="mt-4">
+                  {paso.titulo}
+                </h5>
+
+                <p className="text-muted">
+                  {paso.texto}
+                </p>
+
+              </div>
+
             </div>
-          </div>
+
+          ))}
 
         </div>
 
