@@ -42,23 +42,7 @@ function Hero() {
               </a>
 
             </div>
-
-            <div className="mt-5">
-
-              <span className="badge bg-success me-2">
-                Atención 24/7
-              </span>
-
-              <span className="badge bg-primary me-2">
-                Servicio a Domicilio
-              </span>
-
-              <span className="badge bg-warning text-dark">
-                Soporte Remoto
-              </span>
-
-            </div>
-
+            
           </div>
 
           <div className="col-lg-5">

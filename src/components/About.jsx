@@ -40,27 +40,7 @@ function About() {
               Nuestro objetivo es brindar tranquilidad tecnológica,
               garantizando que cada equipo y sistema funcione de manera eficiente.
             </p>
-
-            <div className="mt-4">
-
-              <span className="badge bg-primary me-2">
-                Soporte Técnico
-              </span>
-
-              <span className="badge bg-warning text-dark me-2">
-                Cámaras CCTV
-              </span>
-
-              <span className="badge bg-success me-2">
-                Soporte Remoto
-              </span>
-
-              <span className="badge bg-dark">
-                Desarrollo Web
-              </span>
-
-            </div>
-
+            
           </div>
 
         </div>
