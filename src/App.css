@@ -435,3 +435,83 @@ CLIENTES
     margin:auto;
 
 }
+
+/*=========================
+CONTACTO
+==========================*/
+
+#contacto h2{
+    color:#0B3D91;
+}
+
+#contacto .card{
+    border-radius:20px;
+}
+
+#contacto input,
+#contacto textarea{
+
+    border-radius:12px;
+    border:1px solid #dcdcdc;
+
+}
+
+#contacto input:focus,
+#contacto textarea:focus{
+
+    border-color:#0B3D91;
+    box-shadow:0 0 0 .2rem rgba(11,61,145,.15);
+
+}
+
+#contacto .btn{
+
+    border-radius:50px;
+
+}
+
+/*=========================
+FOOTER
+==========================*/
+
+footer{
+
+    background:#0B3D91;
+
+}
+
+footer h3,
+footer h5{
+
+    color:white;
+
+}
+
+footer p,
+footer li{
+
+    color:rgba(255,255,255,.85);
+
+    line-height:2;
+
+}
+
+footer ul{
+
+    padding-left:0;
+
+}
+
+footer li{
+
+    list-style:none;
+
+}
+
+footer .btn{
+
+    border-radius:40px;
+
+    padding:10px 30px;
+
+}

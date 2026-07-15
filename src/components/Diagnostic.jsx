@@ -1,54 +1,92 @@
 function Diagnostic() {
   return (
-    <section className="py-5 bg-warning">
+    <section
+      className="py-5"
+      style={{
+        background: "#f8f9fa",
+      }}
+    >
+      <div className="container">
 
-      <div className="container text-center">
+        <div className="row align-items-center">
 
-        <h2 className="fw-bold">
-          ¿Tu computador está lento o presenta fallas?
-        </h2>
+          <div className="col-lg-8">
 
-        <p className="lead mt-3">
-          Recibe orientación inicial y atención rápida para
-          solucionar problemas de software, hardware,
-          redes o cámaras de seguridad.
-        </p>
+            <span
+              className="fw-bold"
+              style={{ color: "#ff7a00" }}
+            >
+              SOPORTE TÉCNICO
+            </span>
 
-        <div className="row mt-4">
+            <h2
+              className="fw-bold mt-2"
+              style={{ color: "#0B3D91" }}
+            >
+              ¿Necesitas ayuda con tus equipos?
+            </h2>
 
-          <div className="col-md-3">
-            <h5>✓ Diagnóstico Inicial</h5>
+            <p className="lead text-muted mt-3">
+              Brindamos soporte técnico para computadores,
+              servidores, redes y cámaras de seguridad,
+              tanto para hogares como para empresas.
+            </p>
+
+            <div className="row mt-4">
+
+              <div className="col-md-6 mb-3">
+                ✅ Diagnóstico inicial
+              </div>
+
+              <div className="col-md-6 mb-3">
+                ✅ Soporte remoto
+              </div>
+
+              <div className="col-md-6 mb-3">
+                ✅ Servicio a domicilio
+              </div>
+
+              <div className="col-md-6 mb-3">
+                ✅ Cotización sin compromiso
+              </div>
+
+            </div>
+
           </div>
 
-          <div className="col-md-3">
-            <h5>✓ Soporte Remoto</h5>
+          <div className="col-lg-4 text-center mt-4 mt-lg-0">
+
+            <div
+              className="shadow rounded-4 p-4 bg-white"
+            >
+
+              <h4
+                className="fw-bold"
+                style={{ color: "#0B3D91" }}
+              >
+                ¿Listo para comenzar?
+              </h4>
+
+              <p className="text-muted">
+                Escríbenos y recibe asesoría personalizada.
+              </p>
+
+              <a
+                href="https://wa.me/573117317968?text=Hola,%20quiero%20solicitar%20información%20sobre%20sus%20servicios."
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-warning btn-lg w-100 fw-bold"
+              >
+                Solicitar Soporte
+              </a>
+
+            </div>
+
           </div>
-
-          <div className="col-md-3">
-            <h5>✓ Servicio a Domicilio</h5>
-          </div>
-
-          <div className="col-md-3">
-            <h5>✓ Cotización sin Compromiso</h5>
-          </div>
-
-        </div>
-
-        <div className="mt-4">
-
-          <a
-            href="https://wa.me/573058163276"
-            target="_blank"
-            rel="noreferrer"
-            className="btn btn-dark btn-lg"
-          >
-            Solicitar por WhatsApp
-          </a>
 
         </div>
 
       </div>
-
     </section>
   );
 }

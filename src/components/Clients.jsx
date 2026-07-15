@@ -39,7 +39,7 @@ function Clients() {
 
   return (
 
-    <section className="py-5">
+    <section id="clientes" className="py-5">
 
       <div className="container">
 
