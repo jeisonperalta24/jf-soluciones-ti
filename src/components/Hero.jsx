@@ -1,3 +1,5 @@
+import heroImage from "../assets/images/hero-tech.jpg";
+
 function Hero() {
   return (
     <section id="inicio" className="hero">
@@ -6,63 +8,69 @@ function Hero() {
 
         <div className="row align-items-center">
 
-          <div className="col-lg-7">
+          {/* Texto */}
 
-            <h1 className="display-4 fw-bold">
-              Soporte Técnico y Soluciones Tecnológicas
+          <div className="col-lg-6">
+
+            <span className="text-warning fw-bold">
+              JF SOLUCIONES TI
+            </span>
+
+            <h1 className="display-3 fw-bold mt-3">
+              Soluciones Tecnológicas para Hogares y Empresas
             </h1>
 
             <p className="lead mt-4">
-              Ayudamos a hogares, negocios y empresas con
-              mantenimiento de computadores, soporte remoto,
-              cámaras de seguridad, instalación de programas
-              y soluciones tecnológicas.
-            </p>
 
-            <p className="fs-5 fw-semibold text-warning">
-              Tu tranquilidad tecnológica, nuestra prioridad.
+              Brindamos soporte técnico especializado,
+              mantenimiento de computadores,
+              instalación de cámaras de seguridad,
+              redes, servidores y desarrollo web
+              con atención rápida y profesional.
+
             </p>
 
             <div className="mt-4">
 
               <a
-                href="https://wa.me/573058163276"
-                className="btn btn-warning btn-lg me-3"
+                href="https://wa.me/573117317968"
                 target="_blank"
                 rel="noreferrer"
+                className="btn btn-warning btn-lg me-3"
               >
                 Solicitar Soporte
               </a>
 
               <a
-                href="#contacto"
+                href="#servicios"
                 className="btn btn-outline-light btn-lg"
               >
-                Contáctanos
+                Ver Servicios
               </a>
 
             </div>
-            
-          </div>
 
-          <div className="col-lg-5">
+            <div className="mt-5">
 
-            <div className="card border-0 shadow-lg p-4">
+              <p>✔ Atención personalizada</p>
 
-              <h3 className="text-center text-primary">
-                ¿Por qué elegirnos?
-              </h3>
+              <p>✔ Soporte remoto y presencial</p>
 
-              <hr />
-
-              <p>✅ Atención 24/7</p>
-              <p>✅ Diagnóstico inicial</p>
-              <p>✅ Soporte remoto inmediato</p>
-              <p>✅ Servicio a domicilio</p>
-              <p>✅ Personal capacitado</p>
-              <p>✅ Soluciones para hogares y empresas</p>
+              <p>✔ Hogares, negocios y empresas</p>
 
             </div>
+
+          </div>
+
+          {/* Imagen */}
+
+          <div className="col-lg-6 text-center">
+
+            <img
+              src={heroImage}
+              alt="JF Soluciones TI"
+              className="img-fluid rounded-4 shadow-lg"
+            />
 
           </div>
 

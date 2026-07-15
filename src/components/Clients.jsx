@@ -1,83 +1,94 @@
-import catering from "../assets/images/clientes/catering-place.png";
+import catering from "../assets/images/clientes/catering.png";
+import mayor from "../assets/images/clientes/mayor.png";
 import anhelos from "../assets/images/clientes/anhelos.png";
-import colegio from "../assets/images/clientes/mayor-inglaterra.png";
-import mrclean from "../assets/images/clientes/mr-clean.png";
+import mrclean from "../assets/images/clientes/mrclean.png";
 
 function Clients() {
 
   const clientes = [
+
     {
-      nombre: "",
       logo: catering,
-      web: "https://cateringplace.com.co/"
+      nombre: "Catering Place SAS",
+      trabajo:
+        "Sistema completo de cámaras de seguridad, instalación y configuración CCTV."
     },
+
     {
-      nombre: "",
+      logo: mayor,
+      nombre: "Colegio Campestre Mayor de Inglaterra",
+      trabajo:
+        "Instalación de cámaras de seguridad y soporte tecnológico."
+    },
+
+    {
       logo: anhelos,
-      web: "https://anheloswedding.com.co/"
+      nombre: "Anhelos Wedding Planner",
+      trabajo:
+        "Soporte técnico y mantenimiento de equipos."
     },
+
     {
-      nombre: "",
-      logo: colegio,
-      web: "https://www.mayordeinglaterra.edu.co/"
-    },
-    {
-      nombre: "",
       logo: mrclean,
-      web: "https://cleanservice.com.co/"
+      nombre: "MR Clean Services",
+      trabajo:
+        "Soporte técnico y soluciones tecnológicas."
     }
+
   ];
 
   return (
-    <section className="py-5 bg-light">
+
+    <section className="py-5">
 
       <div className="container">
 
-        <h2 className="text-center fw-bold">
-          Empresas que confían en nosotros
-        </h2>
+        <div className="text-center mb-5">
 
-        <p className="text-center text-muted mb-5">
-          Hemos brindado soporte tecnológico,
-          mantenimiento y soluciones digitales
-          a diferentes organizaciones.
-        </p>
+          <span className="text-warning fw-bold">
+            NUESTROS CLIENTES
+          </span>
 
-        <div className="row">
+          <h2 className="fw-bold mt-2">
+            Empresas que han confiado en JF Soluciones TI
+          </h2>
+
+          <p className="text-muted">
+            Nuestro compromiso con la calidad nos ha permitido apoyar a diferentes organizaciones en sus proyectos tecnológicos.
+          </p>
+
+        </div>
+
+        <div className="row g-4">
 
           {clientes.map((cliente, index) => (
 
             <div
+              className="col-lg-3 col-md-6"
               key={index}
-              className="col-md-3 mb-4"
             >
 
-              <div className="card client-card shadow-sm h-100 text-center">
+              <div className="client-card card shadow h-100">
 
-                <div className="card-body">
+                <div className="card-body text-center">
 
                   <img
                     src={cliente.logo}
                     alt={cliente.nombre}
-                    className="img-fluid mb-3"
+                    className="img-fluid mb-4"
                     style={{
-                      maxHeight: "90px",
+                      height: "80px",
                       objectFit: "contain"
                     }}
                   />
 
-                  <h6>
-                    {cliente.nombre}
-                  </h6>
+                  <h5>{cliente.nombre}</h5>
 
-                  <a
-                    href={cliente.web}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn btn-outline-primary btn-sm mt-2"
-                  >
-                    Visitar sitio
-                  </a>
+                  <p className="text-muted">
+
+                    {cliente.trabajo}
+
+                  </p>
 
                 </div>
 
@@ -92,7 +103,9 @@ function Clients() {
       </div>
 
     </section>
+
   );
+
 }
 
 export default Clients;
